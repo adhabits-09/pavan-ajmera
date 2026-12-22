@@ -1476,27 +1476,6 @@
         font-size: 0.9rem !important;
       }
     }
-    /* Inline lead form */
-    .lead-wrap{max-width:480px;margin:0 auto;}
-    .lead-card{animation:fadeInUp 0.8s ease-out 0.2s forwards;opacity:0;}
-    .lead-form .form-label{text-align:left;}
-    .fld-err{display:none;color:#dc2626;font-size:0.78rem;margin-top:4px;text-align:left;}
-    .fld.bad .fld-err{display:block;}
-    .fld.bad .form-control,.fld.bad .form-select{border-color:#ef4444;}
-    .consent-row{display:flex;gap:10px;align-items:flex-start;font-size:0.8rem;color:var(--text-secondary);text-align:left;cursor:pointer;}
-    .consent-row input{margin-top:3px;width:16px;height:16px;flex:0 0 16px;accent-color:var(--primary-blue);}
-    .consent-row.bad{color:#dc2626;}
-    .btn-submit:disabled{opacity:0.7;cursor:wait;transform:none;}
-    .form-safe{text-align:center;color:var(--text-light);font-size:0.78rem;margin:10px 0 0;}
-    .cta-card .lead-card{box-shadow:0 20px 50px rgba(37,99,235,0.18);}
-    .ok-overlay{position:fixed;inset:0;background:rgba(15,23,42,0.8);backdrop-filter:blur(12px);z-index:10003;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;visibility:hidden;transition:all 0.3s ease;}
-    .ok-overlay.show{opacity:1;visibility:visible;}
-    .ok-modal{background:white;border-radius:24px;max-width:420px;width:100%;padding:2.2rem 1.8rem;text-align:center;box-shadow:0 30px 60px -15px rgba(0,0,0,0.4);transform:scale(0.92);transition:transform 0.3s ease;}
-    .ok-overlay.show .ok-modal{transform:scale(1);}
-    .ok-icon{width:72px;height:72px;border-radius:50%;background:#dcfce7;color:#16a34a;font-size:2.2rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;}
-    .ok-modal.err .ok-icon{background:#fee2e2;color:#dc2626;}
-    .ok-modal h3{font-size:1.35rem;color:var(--text-primary);margin-bottom:0.5rem;}
-    .ok-modal p{color:var(--text-secondary);margin-bottom:1.5rem;}
   </style>
 <base target="_blank">
 </head>
@@ -1569,80 +1548,10 @@
           </div>
         </div>
 
-        <div class="lead-wrap">
-        <div class="form-card lead-card text-start" id="apply">
-          <div class="form-header">
-            <h2 class="h4 fw-bold mb-1">&#10024; Begin Your Journey</h2>
-            <p class="small mb-0">Fill in your details to get started</p>
-          </div>
-          <div class="card-body p-4">
-            <form class="lead-form" novalidate>
-              <div class="row g-3">
-                <div class="col-12 fld">
-                  <label class="form-label">Full Name *</label>
-                  <input name="name" type="text" class="form-control" placeholder="Enter your full name" autocomplete="name">
-                  <div class="fld-err">Please enter your full name</div>
-                </div>
-                <div class="col-12 fld">
-                  <label class="form-label">Active Number *</label>
-                  <input name="phone" type="tel" inputmode="numeric" class="form-control" placeholder="10-digit mobile number" maxlength="10" autocomplete="tel">
-                  <div class="fld-err">Enter a valid 10-digit mobile number</div>
-                </div>
-                <div class="col-6 fld">
-                  <label class="form-label">Age *</label>
-                  <input name="age" type="number" inputmode="numeric" class="form-control" min="18" max="65" placeholder="Your age">
-                  <div class="fld-err">Age must be 18–65</div>
-                </div>
-                <div class="col-6 fld">
-                  <label class="form-label">Gender *</label>
-                  <select name="gender" class="form-select">
-                    <option value="">Select</option>
-                    <option>Male</option>
-                    <option>Female</option>
-                    <option>Other</option>
-                  </select>
-                  <div class="fld-err">Please select</div>
-                </div>
-                <div class="col-12 fld">
-                  <label class="form-label">Qualification *</label>
-                  <select name="qualification" class="form-select">
-                    <option value="">Select your qualification</option>
-                    <option>10th</option>
-                    <option>12th</option>
-                    <option>Diploma</option>
-                    <option>Graduate</option>
-                    <option>Post Graduate</option>
-                    <option>Other</option>
-                  </select>
-                  <div class="fld-err">Please select your qualification</div>
-                </div>
-                <div class="col-12 fld">
-                  <label class="form-label">Current Status *</label>
-                  <select name="profession" class="form-select">
-                    <option value="">Select your status</option>
-                    <option>Student</option>
-                    <option>Working Professional</option>
-                    <option>Homemaker</option>
-                    <option>Entrepreneur</option>
-                    <option>Other</option>
-                  </select>
-                  <div class="fld-err">Please select your status</div>
-                </div>
-                <div class="col-12">
-                  <label class="consent-row"><input type="checkbox" name="consent"> <span>I agree to be contacted by Pavan Teli's team about this program and accept the <a href="#" class="pp-link">Privacy Policy</a>.</span></label>
-                </div>
-                <div class="col-12">
-                  <button type="submit" class="btn-submit">
-                    <i data-lucide="send" style="width:18px;vertical-align:middle;margin-right:8px;"></i>
-                    <span class="btn-txt">Submit Details</span>
-                  </button>
-                  <p class="form-safe">&#128274; Your details are safe and never shared.</p>
-                </div>
-              </div>
-            </form>
-          </div>
-        </div>
-        </div>
+        <button class="btn-primary-custom open-any animate-fade-up delay-200" data-source="Hero Button">
+          <i data-lucide="message-circle-heart" width="20"></i>
+          Start Your Journey
+        </button>
       </div>
     </div>
   </div>
@@ -1946,80 +1855,10 @@
         </div>
       </div>
 
-      <div class="lead-wrap">
-      <div class="form-card lead-card text-start" id="apply2">
-          <div class="form-header">
-            <h2 class="h4 fw-bold mb-1">&#10024; Begin Your Journey</h2>
-            <p class="small mb-0">Fill in your details to get started</p>
-          </div>
-          <div class="card-body p-4">
-            <form class="lead-form" novalidate>
-              <div class="row g-3">
-                <div class="col-12 fld">
-                  <label class="form-label">Full Name *</label>
-                  <input name="name" type="text" class="form-control" placeholder="Enter your full name" autocomplete="name">
-                  <div class="fld-err">Please enter your full name</div>
-                </div>
-                <div class="col-12 fld">
-                  <label class="form-label">Active Number *</label>
-                  <input name="phone" type="tel" inputmode="numeric" class="form-control" placeholder="10-digit mobile number" maxlength="10" autocomplete="tel">
-                  <div class="fld-err">Enter a valid 10-digit mobile number</div>
-                </div>
-                <div class="col-6 fld">
-                  <label class="form-label">Age *</label>
-                  <input name="age" type="number" inputmode="numeric" class="form-control" min="18" max="65" placeholder="Your age">
-                  <div class="fld-err">Age must be 18–65</div>
-                </div>
-                <div class="col-6 fld">
-                  <label class="form-label">Gender *</label>
-                  <select name="gender" class="form-select">
-                    <option value="">Select</option>
-                    <option>Male</option>
-                    <option>Female</option>
-                    <option>Other</option>
-                  </select>
-                  <div class="fld-err">Please select</div>
-                </div>
-                <div class="col-12 fld">
-                  <label class="form-label">Qualification *</label>
-                  <select name="qualification" class="form-select">
-                    <option value="">Select your qualification</option>
-                    <option>10th</option>
-                    <option>12th</option>
-                    <option>Diploma</option>
-                    <option>Graduate</option>
-                    <option>Post Graduate</option>
-                    <option>Other</option>
-                  </select>
-                  <div class="fld-err">Please select your qualification</div>
-                </div>
-                <div class="col-12 fld">
-                  <label class="form-label">Current Status *</label>
-                  <select name="profession" class="form-select">
-                    <option value="">Select your status</option>
-                    <option>Student</option>
-                    <option>Working Professional</option>
-                    <option>Homemaker</option>
-                    <option>Entrepreneur</option>
-                    <option>Other</option>
-                  </select>
-                  <div class="fld-err">Please select your status</div>
-                </div>
-                <div class="col-12">
-                  <label class="consent-row"><input type="checkbox" name="consent"> <span>I agree to be contacted by Pavan Teli's team about this program and accept the <a href="#" class="pp-link">Privacy Policy</a>.</span></label>
-                </div>
-                <div class="col-12">
-                  <button type="submit" class="btn-submit">
-                    <i data-lucide="send" style="width:18px;vertical-align:middle;margin-right:8px;"></i>
-                    <span class="btn-txt">Submit Details</span>
-                  </button>
-                  <p class="form-safe">&#128274; Your details are safe and never shared.</p>
-                </div>
-              </div>
-            </form>
-          </div>
-        </div>
-      </div>
+      <button class="btn-primary-custom open-any animate-pulse-glow" data-source="Final CTA" style="border: none;">
+        <i data-lucide="send" width="18"></i>
+        Connect on WhatsApp Now
+      </button>
     </div>
 
     <p class="small mb-3" style="color:var(--text-secondary); font-style: italic;">
@@ -2084,6 +1923,9 @@
 
 
 
+<!-- Form Popup Backdrop -->
+<div class="form-backdrop" id="formBackdrop"></div>
+
 <!-- Privacy Policy Modal -->
 <div class="pp-overlay" id="ppOverlay">
   <div class="pp-modal">
@@ -2109,33 +1951,83 @@
   </div>
 </div>
 
-<!-- Success Popup -->
-<div class="ok-overlay" id="okOverlay" role="dialog" aria-modal="true">
-  <div class="ok-modal">
-    <div class="ok-icon" id="okIcon">&#10003;</div>
-    <h3 id="okTitle">Form Submitted Successfully!</h3>
-    <p id="okMsg">Thank you for your interest. Our team will contact you within 24 hours.</p>
-    <button type="button" class="btn-submit" id="okBtn" style="width:auto;padding:0.8rem 2.5rem;">Okay</button>
+<!-- Form Popup -->
+<div id="formContainer">
+  <div class="form-card border-0">
+    <div class="form-header">
+      <h2 class="h4 fw-bold mb-1">&#10024; Begin Your Journey</h2>
+      <p class="small mb-0">Fill in your details to get started</p>
+    </div>
+    <div class="card-body p-4 position-relative">
+      <button id="closeFormBtn" class="btn-close position-absolute" style="top: 15px; right: 15px;" aria-label="Close"></button>
+
+      <form id="mainForm" novalidate>
+        <input type="hidden" id="sourceInfo" name="sourceInfo">
+        <div class="row g-3">
+          <div class="col-12">
+            <label class="form-label">Full Name *</label>
+            <input id="inp_name" type="text" class="form-control" required placeholder="Enter your full name">
+          </div>
+          <div class="col-12">
+            <label class="form-label">Active Number *</label>
+            <input id="inp_phone" type="tel" class="form-control" required placeholder="10-digit mobile number" maxlength="10">
+          </div>
+          <div class="col-6">
+            <label class="form-label">Age *</label>
+            <input id="inp_age" type="number" class="form-control" required min="15" max="65" placeholder="Your age">
+          </div>
+          <div class="col-6">
+            <label class="form-label">Gender *</label>
+            <select id="inp_language" class="form-select" required>
+              <option value="">Select</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="col-12">
+            <label class="form-label">Current Status *</label>
+            <select id="inp_profession" class="form-select" required>
+              <option value="">Select your status</option>
+              <option>Student</option>
+              <option>Working Professional</option>
+              <option>Homemaker</option>
+              <option>Entrepreneur</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="col-12">
+            <button type="submit" class="btn-submit">
+              <i data-lucide="send" style="width:18px;vertical-align:middle;margin-right:8px;"></i>
+              Send &amp; Connect on WhatsApp
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
   </div>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 <script>
 // Initialize Lucide icons
-try { lucide.createIcons(); } catch (e) {}
+lucide.createIcons();
 
 // Google Sheet Script URL
 const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyqD_NfsLaYmMWHQ67Y4JLP7eYRqWxYvL7Lit9JEQSUe8ba0qv35hzYNJRQ3LgVXa7K/exec";
 
+// WhatsApp Number (with country code, no + or spaces)
+const WA_NUMBER_INT = "919509908318";
 
 /* ============================================================
    META PIXEL TRACKING - CONTACT EVENT
 
    Rule: Contact event fires ONLY ONCE per session, and ONLY 
    when user completes the FULL funnel:
-   1. Fills the form on the page
+   1. Clicks any CTA button (opens form popup)
    2. Fills out the form with all details
-   3. Clicks "Submit Details" and the data is sent to the Google Sheet
+   3. Clicks "Send & Connect on WhatsApp" (form submit)
+   4. Gets redirected to WhatsApp with all details
 
    The event does NOT fire on any other button clicks.
    sessionStorage ensures it fires only once per browser tab.
@@ -2145,6 +2037,7 @@ function trackContactEvent() {
   if (typeof fbq !== 'undefined' && !sessionStorage.getItem('pavan_contact_tracked')) {
     fbq('track', 'Contact');
     sessionStorage.setItem('pavan_contact_tracked', 'true');
+    console.log("[Meta Pixel] Contact event tracked successfully (once per session)");
   }
 }
 
@@ -2224,126 +2117,120 @@ document.querySelectorAll('.animate-fade-up, .animate-slide-left, .animate-slide
   observer.observe(el);
 });
 
-// Elements
+// Form popup elements
+const formBackdrop = document.getElementById('formBackdrop');
+const formContainer = document.getElementById('formContainer');
+const mainForm = document.getElementById('mainForm');
+const sourceInfo = document.getElementById('sourceInfo');
+const closeFormBtn = document.getElementById('closeFormBtn');
 const ppOverlay = document.getElementById('ppOverlay');
 const ppClose = document.getElementById('ppClose');
 const privacyBtn = document.getElementById('privacyBtn');
-const okOverlay = document.getElementById('okOverlay');
+
+// Open form popup (NO pixel tracking here - just opens the form)
+function openForm(source = 'Website') {
+  sourceInfo.value = source;
+  formBackdrop.classList.add('show');
+  formContainer.classList.add('show');
+  document.body.style.overflow = 'hidden';
+}
+
+// Close form popup
+function closeForm() {
+  formBackdrop.classList.remove('show');
+  formContainer.classList.remove('show');
+  document.body.style.overflow = '';
+  setTimeout(() => mainForm.reset(), 300);
+}
 
 // Privacy modal functions
 function openPrivacy() {
   ppOverlay.classList.add('show');
   document.body.style.overflow = 'hidden';
 }
+
 function closePrivacy() {
   ppOverlay.classList.remove('show');
   document.body.style.overflow = '';
 }
+
+// Event listeners for popup
+formBackdrop.addEventListener('click', closeForm);
+closeFormBtn.addEventListener('click', closeForm);
 privacyBtn.addEventListener('click', openPrivacy);
 ppClose.addEventListener('click', closePrivacy);
 ppOverlay.addEventListener('click', function(e) {
   if (e.target === ppOverlay) closePrivacy();
 });
-document.querySelectorAll('.pp-link').forEach(l => l.addEventListener('click', e => { e.preventDefault(); openPrivacy(); }));
 
-// Success / error popup
-function showResult(ok) {
-  const modal = okOverlay.querySelector('.ok-modal');
-  modal.classList.toggle('err', !ok);
-  document.getElementById('okIcon').innerHTML = ok ? '&#10003;' : '!';
-  document.getElementById('okTitle').textContent = ok ? 'Form Submitted Successfully!' : 'Something went wrong';
-  document.getElementById('okMsg').textContent = ok
-    ? 'Thank you for your interest. Our team will contact you within 24 hours.'
-    : 'Please check your internet connection and try again.';
-  okOverlay.classList.add('show');
-  document.body.style.overflow = 'hidden';
-}
-function closeResult() {
-  okOverlay.classList.remove('show');
-  document.body.style.overflow = '';
-}
-document.getElementById('okBtn').addEventListener('click', closeResult);
-okOverlay.addEventListener('click', e => { if (e.target === okOverlay) closeResult(); });
-
-// Other CTA buttons now scroll to the form at the top (no popup, no WhatsApp)
+// Open form when ANY .open-any button is clicked
+// NOTE: NO Meta Pixel event fires here. It only opens the form popup.
 document.addEventListener('click', e => {
   const trigger = e.target.closest('.open-any');
-  if (trigger) {
+  if (trigger && !trigger.closest('#formContainer')) {
     e.preventDefault();
-    const target = document.getElementById('apply');
-    target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    setTimeout(() => { const f = target.querySelector('input[name="name"]'); if (f) f.focus({ preventScroll: true }); }, 600);
+    openForm(trigger.getAttribute('data-source') || 'Website');
   }
 });
 
 /* ============================================================
-   FORM SUBMISSION - data goes to Google Sheet only.
-   No WhatsApp redirect. Contact event fires only after a
-   successful submit, once per session.
+   FORM SUBMISSION HANDLER - FINAL ACTION
+   This is the ONLY place where Contact event fires.
+   Conditions:
+   - Form must be fully filled and valid
+   - Data gets sent to Google Sheet
+   - Contact event tracks ONCE per session
+   - User gets redirected to WhatsApp with all details
    ============================================================ */
-document.querySelectorAll('.lead-form').forEach(form => {
-  const get = n => form.querySelector('[name="' + n + '"]');
-  const btn = form.querySelector('.btn-submit');
-  const btnTxt = form.querySelector('.btn-txt');
-  const consentRow = form.querySelector('.consent-row');
+mainForm.addEventListener('submit', function(e) {
+  e.preventDefault();
 
-  get('phone').addEventListener('input', e => { e.target.value = e.target.value.replace(/\D/g, '').slice(0, 10); });
-  form.querySelectorAll('input, select').forEach(el => ['input', 'change'].forEach(ev => el.addEventListener(ev, () => {
-    const f = el.closest('.fld'); if (f) f.classList.remove('bad');
-    if (el.name === 'consent') consentRow.classList.remove('bad');
-  })));
-  const mark = (n, bad) => { get(n).closest('.fld').classList.toggle('bad', bad); return !bad; };
+  const name = document.getElementById('inp_name').value.trim();
+  const phone = document.getElementById('inp_phone').value.replace(/\D/g, '');
+  const age = document.getElementById('inp_age').value;
+  const language = document.getElementById('inp_language').value;
+  const profession = document.getElementById('inp_profession').value;
+  const source = sourceInfo.value || 'Website';
 
-  form.addEventListener('submit', async function(e) {
-    e.preventDefault();
-    if (btn.disabled) return;
+  // Validation
+  if (!name || phone.length < 10 || !age || !language || !profession) {
+    alert('Please fill all fields correctly with a valid 10-digit phone number.');
+    return;
+  }
 
-    const name = get('name').value.trim();
-    const phone = get('phone').value.trim();
-    const age = get('age').value;
-    const gender = get('gender').value;
-    const qualification = get('qualification').value;
-    const profession = get('profession').value;
-    const consent = get('consent').checked;
+  // Send data to Google Sheet
+  const formData = new FormData();
+  formData.append('name', name);
+  formData.append('phone', phone);
+  formData.append('age', age);
+  formData.append('gender', language);
+  formData.append('profession', profession);
+  formData.append('source', source);
+  formData.append('timestamp', new Date().toISOString());
 
-    const valid = [
-      mark('name', name.length < 2),
-      mark('phone', !/^[6-9]\d{9}$/.test(phone)),
-      mark('age', !age || +age < 18 || +age > 65),
-      mark('gender', !gender),
-      mark('qualification', !qualification),
-      mark('profession', !profession)
-    ].every(Boolean);
-    consentRow.classList.toggle('bad', !consent);
-    if (!valid || !consent) {
-      const first = form.querySelector('.fld.bad input, .fld.bad select');
-      if (first) first.focus();
-      return;
-    }
-
-    btn.disabled = true; btnTxt.textContent = 'Submitting...';
-
-    const formData = new FormData();
-    formData.append('name', name);
-    formData.append('phone', phone);
-    formData.append('age', age);
-    formData.append('gender', gender);
-    formData.append('qualification', qualification);
-    formData.append('profession', profession);
-    formData.append('source', form.closest('#apply2') ? 'Bottom Form' : 'Top Form');
-    formData.append('timestamp', new Date().toISOString());
-
-    try {
-      await fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', body: formData });
-      trackContactEvent();
-      form.reset();
-      showResult(true);
-    } catch (error) {
-      showResult(false);
-    } finally {
-      btn.disabled = false; btnTxt.textContent = 'Submit Details';
-    }
+  fetch(SCRIPT_URL, {
+    method: 'POST',
+    mode: 'no-cors',
+    body: formData
+  }).catch((error) => {
+    console.error('Sheet error:', error);
   });
+
+  // =====================================================
+  // META PIXEL: Contact Event - FIRES ONLY HERE
+  // Only on successful form submit, only once per session
+  // =====================================================
+  trackContactEvent();
+
+  // Redirect to WhatsApp with all details
+  const message = encodeURIComponent(
+    `Hello Pavan Teli! 👋\n\nI'm interested in your digital mentorship program. Here are my details:\n\n📝 Name: ${name}\n📱 Number: ${phone}\n🎂 Age: ${age}\n⚧ Gender: ${language}\n💼 Status: ${profession}\n\nI'm excited to start my journey. Please share the next steps!\n\nThank you! ✨`
+  );
+
+  window.open(`https://wa.me/${WA_NUMBER_INT}?text=${message}`, '_blank');
+
+  // Close the form popup
+  closeForm();
 });
 
 // Smooth scroll for anchor links
@@ -2360,8 +2247,8 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 // Escape key to close modals
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') {
+    closeForm();
     closePrivacy();
-    closeResult();
   }
 });
 </script>
